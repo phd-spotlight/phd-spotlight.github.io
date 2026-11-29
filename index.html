@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -28,18 +28,42 @@
     <div class="pool" aria-hidden="true"></div>
     <div class="pool spot-right" aria-hidden="true"></div>
 
+    <div class="hero-layout">
     <div class="hero-inner">
       <h1 class="title">PhD <em>Spotlight</em></h1>
 
       <p class="event-description">The PhD poster session of the Department of Computer Science, University of Pisa.</p>
       <p class="lead">Discover the research,<br>meet the people doing it.</p>
 
-      <p class="meta"><time datetime="2026-11-23"><span>Monday</span><i>·</i><span>November 30, 2026</span></time><i>·</i><span>16:00</span></p>
+      <p class="meta"><time datetime="2026-11-30"><span>Monday</span><i>·</i><span>November 30, 2026</span></time><i>·</i><span>16:00</span></p>
 
       <div class="cta">
         <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScNt8t_xn93SWNhsYHunqTd8aHEWPwvLBZ_q_6nFOHw_ko96g/viewform?usp=header" target="_blank" rel="noopener">Attend</a>
         <a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSf3hJLAb6SPIXuTfyxqnSUZwpuA-gJuerfcMg7tByEh4EqR3w/viewform?usp=header" target="_blank" rel="noopener">Present a poster</a>
       </div>
+    </div>
+
+    <figure class="stand">
+      <div class="stand-light" aria-hidden="true"></div>
+      <div class="stand-board">
+        <span class="stand-mast" aria-hidden="true"></span>
+        <a class="stand-frame" href="#posters" aria-label="Posters on show: see them all">
+          <img class="is-active" src="assets/posters/thumbs/alessandro-dipalma.jpg" alt="" width="720" height="1019" fetchpriority="low">
+          <img src="" alt="" width="720" height="1019" hidden>
+        </a>
+      </div>
+      <div class="stand-easel" aria-hidden="true">
+        <span class="stand-ledge"></span>
+        <span class="stand-leg stand-leg-left"></span>
+        <span class="stand-leg stand-leg-right"></span>
+        <span class="stand-leg stand-leg-back"></span>
+      </div>
+      <figcaption class="stand-caption">
+        <span class="stand-presenter">Alessandro Dipalma</span>
+        <span class="stand-title">Investigating Circadian Rhythms with Deep Graph Networks and Graph Structure Learning</span>
+      </figcaption>
+      <a class="stand-btn" href="#posters">See all the posters <span aria-hidden="true">↓</span></a>
+    </figure>
     </div>
 
     <a class="scroll-hint" href="#about" aria-label="Read more">↓</a>
@@ -69,6 +93,458 @@
           <span class="desc">To keep the conversations going.</span>
         </li>
       </ol>
+    </section>
+
+    <section id="posters" class="posters">
+      <h2>Posters <small>26 posters · select one to read the abstract</small></h2>
+      <div class="poster-filters" role="group" aria-label="Filter posters by research area" hidden></div>
+      <div class="carousel">
+        <button class="carousel-btn carousel-prev" type="button" aria-label="Previous posters" hidden>←</button>
+        <ul class="poster-track" aria-label="Posters" tabindex="0">
+        <li class="poster-card" id="poster-alessandro-dipalma" data-areas="AI/ML|Digital Health, Bioinformatics and Computational Biology">
+          <a class="poster-thumb" href="assets/posters/alessandro-dipalma.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/alessandro-dipalma.jpg" alt="Poster: Investigating Circadian Rhythms with Deep Graph Networks and Graph Structure Learning" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Investigating Circadian Rhythms with Deep Graph Networks and Graph Structure Learning</h3>
+            <p class="poster-presenter">Alessandro Dipalma</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Digital Health, Bioinformatics and Computational Biology</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Alessandro Dipalma, Kousha Changizi Ashtiani, Pierre Baldi, Alessio Micheli, Paolo Milazzo</p>
+              <p class="poster-contact"><a href="mailto:alessandro.dipalma@phd.unipi.it">alessandro.dipalma@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Circadian rhythms regulate key physiological processes, and their disruption is increasingly linked to various diseases. However, the interactome-level patterns connecting clock dysfunction to these diseases remain unclear. In this work, we formulate the prediction of circadian gene oscillation as a node classification task on protein and gene interaction networks, demonstrating that oscillatory behavior can be accurately predicted exploiting information about other genes in the interaction network. Leveraging Deep Graph Networks (DGNs), we successfully predict the oscillation of unknown genes by depicting the network&#x27;s active state using an initial binary expression feature. Evaluations across 109 Mus Musculus datasets show that DGN architectures significantly outperform baselines not accounting for graph topology. This performance advantage is particularly strong when the initial expression features alone are minimally informative. Our results suggest that the topology of interaction networks, combined with a single static snapshot of gene activation, may capture system-level patterns associated with circadian oscillatory behavior, despite the absence of temporal information.</p></div>
+              <a class="poster-pdf" href="assets/posters/alessandro-dipalma.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-biancamaria-bombino" data-areas="Data Science and Big Data|Social and Information Networks">
+          <a class="poster-thumb" href="assets/posters/biancamaria-bombino.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/biancamaria-bombino.jpg" alt="Poster: Annotation of Positive vs Negative User Interactions for Social Sign Prediction" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Annotation of Positive vs Negative User Interactions for Social Sign Prediction</h3>
+            <p class="poster-presenter">Biancamaria Bombino</p>
+            <ul class="poster-tags"><li>Data Science and Big Data</li><li>Social and Information Networks</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Biancamaria Bombino, Chiara Boldrini, Andrea Passarella, Marco Conti</p>
+              <p class="poster-contact"><a href="mailto:biancamaria.bombino@phd.unipi.it">biancamaria.bombino@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Inferring the sign of social relationships from online interactions is a fundamental challenge in social network analysis. Existing approaches typically rely on sentiment analysis to label individual interactions as positive or negative, then aggregate these labels to assign a sign to the relationship. However, sentiment analysis captures the valence of the content being discussed rather than the nature of the relational exchange itself, a conflation that can lead to systematic misclassification. In this paper, we propose a methodology that addresses this limitation by leveraging Large Language Models (LLMs) in a zero-shot setting to identify interaction-level relational signals (specifically, personal praise and personal attacks directed at the interlocutor) as more direct indicators of positive and negative social ties. We evaluate four models spanning open-weight and proprietary architectures (Qwen2.5:7b, Gemma2:9b, GPT-4o, GPT-5.4-mini) across three prompt designs of increasing complexity, on two human-annotated datasets of approximately 298 and 340 texts respectively. Results show that zero-shot LLMs achieve good classification performance on both tasks without any task-specific training data, establishing a practical baseline for relational annotation. Performance differs across tasks: attack detection is robust to prompt design and model choice, while praise detection is more sensitive to both, reflecting the greater subjectivity of positive relational gestures. These findings lay the groundwork for integrating LLM-based relational annotation into sign prediction pipelines.</p></div>
+              <a class="poster-pdf" href="assets/posters/biancamaria-bombino.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-gabriel-alfredo-carmona-tabja" data-areas="Algorithms and Theoretical Computer Science">
+          <div class="poster-thumb poster-thumb-empty">
+            <span class="poster-thumb-title">Matrix compression? More like tree compression!</span>
+            <span class="poster-thumb-note">Abstract only</span>
+          </div>
+          <div class="poster-info">
+            <h3 class="poster-title">Matrix compression? More like tree compression!</h3>
+            <p class="poster-presenter">Gabriel Alfredo Carmona Tabja</p>
+            <ul class="poster-tags"><li>Algorithms and Theoretical Computer Science</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:gabriel.carmona@phd.unipi.it">gabriel.carmona@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Large matrices often contain substantial redundancy that conventional succinct data structures fail to exploit. In this work, we investigate tree-based representations that leverage the spatial organization and repetitiveness of matrix data to achieve efficient compression while preserving fast operations.</p><p>We introduce depth-first representations of <i>k</i><sup>2</sup>-trees, together with subtree-compressed variants, which reduce space and memory usage while offering competitive query performance and fast matrix-vector multiplication. We further extend these representations to dense matrices, applying them to the lossless compression of quantized large language models. Our results reveal that significant structural repetitiveness persists in neural network weight matrices, even after aggressive quantization.</p><p>Finally, we introduce the <i>k</i><sup>2</sup>-octopus, a novel representation that requires only <i>O</i>(<i>m</i>) bits beyond the information-theoretic lower bound in the worst case, alongside an adaptive variant that never occupies more space than the standard <i>k</i><sup>2</sup>-tree.</p><p>Overall, our results demonstrate that exploiting the spatial structure and repetitiveness of matrices through tree-based representations enables more compact storage while retaining efficient computational operations.</p></div>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-alessio-cascione" data-areas="Explainable AI|Data Science and Big Data">
+          <a class="poster-thumb" href="assets/posters/alessio-cascione.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/alessio-cascione.jpg" alt="Poster: Pivot Tree: An Explainable Model with Pivotal Instances" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Pivot Tree: An Explainable Model with Pivotal Instances</h3>
+            <p class="poster-presenter">Alessio Cascione</p>
+            <ul class="poster-tags"><li>Explainable AI</li><li>Data Science and Big Data</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Alessio Cascione, Mattia Setzu, Riccardo Guidotti</p>
+              <p class="poster-contact"><a href="mailto:alessio.cascione@phd.unipi.it">alessio.cascione@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>As decision-making processes become increasingly complex, machine learning tools have become essential resources for tackling business and social issues. However, many methodologies rely on complex models that experts and everyday users cannot really interpret or understand. This is why constructing interpretable models is crucial. Humans typically make decisions by comparing the case at hand with a few exemplary and representative cases imprinted in their minds. Our objective is to design an approach that can select such exemplary cases, which we call pivots, to build an interpretable predictive model. To this aim, we propose a hierarchical and interpretable pivot selection model inspired by Decision Trees, and based on the similarity between pivots and input instances. Such a model can be used both as a pivot selection method, and as a standalone predictive model. By design, our proposal can be applied to any data type, as we can exploit pre-trained networks for data transformation. Through experiments on various datasets of tabular data, texts, images, and time series, we have demonstrated the superiority of our proposal compared to naive alternatives and state-of-the-art instance selectors, while minimizing the model complexity, i.e., the number of pivots identified.</p></div>
+              <a class="poster-pdf" href="assets/posters/alessio-cascione.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-giacomo-cignoni" data-areas="AI/ML|Computer Vision">
+          <a class="poster-thumb" href="assets/posters/giacomo-cignoni.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/giacomo-cignoni.jpg" alt="Poster: Continual Test-Time Adaptation with Recovery and Protection for Recurring Domains" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Continual Test-Time Adaptation with Recovery and Protection for Recurring Domains</h3>
+            <p class="poster-presenter">Giacomo Cignoni</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Computer Vision</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Giacomo Cignoni, Simone Magistri, Andrew D. Bagdanov, Antonio Carta</p>
+              <p class="poster-contact"><a href="mailto:giacomo.cignoni@phd.unipi.it">giacomo.cignoni@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Imagine a model deployed in the real world, where conditions keep changing: day turns to night, sunny weather turns to fog, and then the sun comes back. In Continual Test-Time Adaptation (CTTA), a model has to adapt on the fly to these changing conditions using only unlabeled data, with no one telling it when the environment has changed or what the new conditions are.</p><p>This setting raises a key challenge: learning vs. forgetting. Adapting to a new condition can help the model, but it can also overwrite what it learned before, so when an earlier condition returns (say, the fog again), the model may have lost what it knew about it. Adapting without labels adds a second risk, since small mistakes in the model’s own predictions can pile up over time.</p><p>We study this problem and introduce IRP (Interference Recovery and Protection), a method that separates what is shared across conditions from what is specific to each one. This lets the model spot harmful interference between conditions, repair it when a familiar condition returns, and protect what it already knows while it keeps adapting. IRP also detects condition changes and returning conditions on its own, with no domain labels.</p><p>On standard CTTA benchmarks, IRP achieves state-of-the-art results across repeated rounds of changing conditions, showing that managing interference carefully helps models both learn new things and remember old ones.</p></div>
+              <a class="poster-pdf" href="assets/posters/giacomo-cignoni.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-jordi-guillem-condom-tibau" data-areas="Social and Information Networks">
+          <a class="poster-thumb" href="assets/posters/jordi-condom.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/jordi-condom.jpg" alt="Poster: Harm in Countering Harm: Uncovering Inequality in Counterspeech Research" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Harm in Countering Harm: Uncovering Inequality in Counterspeech Research</h3>
+            <p class="poster-presenter">Jordi Guillem Condom-Tibau</p>
+            <ul class="poster-tags"><li>Social and Information Networks</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Jordi Guillem Condom-Tibau, Giovanni Puccetti, Stefano Cresci</p>
+              <div class="poster-abstract"><p>Counterspeech, a response to hate speech that seeks to undermine it, is a promising alternative to restrictive content moderation. Hate speech is a social problem, yet counterspeech research is mostly computational and prioritizes model performance over other criteria, with the risk that resources built to counter harm reproduce the inequalities they aim to address. We ask to what extent existing counterspeech resources are representative benchmarks of the reality they aim to counter. Following PRISMA, we screened ACM, Scopus and ACL and selected 38 counterspeech datasets, collected their hate speech–counterspeech pairs, target labels, languages, provenance and citations, and measured target, language and semantic diversity together with dataset reuse. A few datasets are reused constantly, which creates an illusion of volume and diversity; broad target labels and the dominance of English erase specific identities and culturally situated hate; and texts are highly semantically redundant. State-of-the-art results are therefore not deployment-ready: future counterspeech research must maximize real-world representation, not just chase better models.</p></div>
+              <a class="poster-pdf" href="assets/posters/jordi-condom.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-giacomo-fidone" data-areas="AI/ML|Explainable AI">
+          <a class="poster-thumb" href="assets/posters/giacomo-fidone.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/giacomo-fidone.jpg" alt="Poster: Learning Sparse Decision Trees via Transformer Variational Auto-Encoders" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Learning Sparse Decision Trees via Transformer Variational Auto-Encoders</h3>
+            <p class="poster-presenter">Giacomo Fidone</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Explainable AI</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Giacomo Fidone, Alessio Cascione, Riccardo Guidotti</p>
+              <p class="poster-contact"><a href="mailto:giacomo.fidone@phd.unipi.it">giacomo.fidone@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Decision trees are among the most widely used models in machine learning, largely due to their transparent decision logic, making them well-suited for high-stakes decision-making contexts. However, most existing learning algorithms focus on predictive performance, overlooking the joint optimization of other desirable properties, such as structural sparsity.
+In this work we propose TREVIS, an approach for learning decision trees with respect to complex objectives, based on the exploration of the latent space of a Tree Transformer Variational Auto-Encoder (TTVAE).
+By mapping decision trees onto latent representations, TREVIS replaces the discrete search space with a continuous one, enabling gradient-based optimization via a differentiable surrogate model. We experiment with TREVIS for learning decision trees that jointly optimize predictive performance and sparsity. Results show that TREVIS discovers decision trees matching the predictive performance of existing near-optimal algorithms while improving their structural sparsity.</p></div>
+              <a class="poster-pdf" href="assets/posters/giacomo-fidone.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-claudia-gentili" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/claudia-gentili.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/claudia-gentili.jpg" alt="Poster: Continual Learning of Physical Systems" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Continual Learning of Physical Systems</h3>
+            <p class="poster-presenter">Claudia Gentili</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Claudia Gentili, Alessandro Trenta, Andrea Cossu, Davide Bacciu</p>
+              <p class="poster-contact"><a href="mailto:claudia.gentili@phd.unipi.it">claudia.gentili@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Continual learning (CL) designs models that adapt to non-stationary data streams while preserving previously acquired knowledge. Moving away from current CL benchmarks and datasets, we turn our attention to scientific machine learning, and study how CL can approach physical systems, which are inherently continuous in time and space and are naturally described by differential equations over spatio-temporal domains.
+We adopt Derivative Distillation, a distillation-based approach that leverages model derivatives as a compact representation of knowledge and integrates it within a physics-informed learning framework. Results show that the Derivative Distillation enables stable adaptation with minimal forgetting. In some cases, the performance surpasses that of a model jointly trained on all data at once.</p></div>
+              <a class="poster-pdf" href="assets/posters/claudia-gentili.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-gerlando-gramaglia" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/gerlando-gramaglia.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/gerlando-gramaglia.jpg" alt="Poster: Continual Model Routing in Evolving Model Hubs" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Continual Model Routing in Evolving Model Hubs</h3>
+            <p class="poster-presenter">Gerlando Gramaglia</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Jack Bell, Giacomo Carfì, Gerlando Gramaglia, Vincenzo Lomonaco</p>
+              <p class="poster-contact"><a href="mailto:gerlando.gramaglia@phd.unipi.it">gerlando.gramaglia@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>AI model hubs provide access to a rapidly growing collection of powerful pre-trained models, enabling off-the-shelf mixture-of-experts systems with different routing strategies. However, this rapid growth poses two fundamental challenges: scaling model selection across thousands of experts and continually updating routing mechanisms as new models and tasks are introduced. In this paper, we formalise this setting as Continual Model Routing (CMR) and propose CMRBench, a new large-scale benchmark simulating realistic hub expansion and including over 2,000 candidate models. Finally, we introduce CARvE, a contrastive embedding approach for efficient continual model routing via domain-stratified coreset replay and checkpoint-based anchoring. Extensive empirical results and ablations show that CARvE significantly outperforms zero-shot retrieval, fine-tuning, and adapter-merging baselines in model, family, and domain-level accuracy.</p></div>
+              <a class="poster-pdf" href="assets/posters/gerlando-gramaglia.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-matteo-gregorini" data-areas="AI/ML|Causal Discovery">
+          <a class="poster-thumb" href="assets/posters/matteo-gregorini.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/matteo-gregorini.jpg" alt="Poster: FLODO: Collaborative Causal Discovery with Simultaneous Interventions and Federated Instrumental Variables" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">FLODO: Collaborative Causal Discovery with Simultaneous Interventions and Federated Instrumental Variables</h3>
+            <p class="poster-presenter">Matteo Gregorini</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Causal Discovery</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Matteo Gregorini, Chiara Boldrini, Lorenzo Valerio, André Meyer-Vitali</p>
+              <p class="poster-contact"><a href="mailto:m.gregorini@studenti.unipi.it">m.gregorini@studenti.unipi.it</a></p>
+              <div class="poster-abstract"><p>In many distributed systems no single entity observes or controls every variable: each agent sees and acts on its own part of the system, while causal links cross between agents (think of a smart building where heating, ventilation and lighting are run by different controllers). FLODO is a protocol with which such agents learn the causal graph of the whole system together, without pooling their raw data. Every agent holds one of its variables at a random value on a rotating schedule, so that all agents can experiment at the same time; these random values act as instruments in a two-stage least-squares regression split among the agents, which returns exactly the estimates of a central analyst and bounds the expected number of false edges. On simulated systems with 20 variables and three to five agents, FLODO reaches an F1 of 0.99–1.00 with 1,000 samples, outperforms centralized and federated baselines, and reaches an F1 of 0.9 with 0.11–0.20 MB of messages, a level no federated baseline reaches. Joint work with André Meyer-Vitali (DFKI), Chiara Boldrini and Lorenzo Valerio (IIT-CNR).</p></div>
+              <a class="poster-pdf" href="assets/posters/matteo-gregorini.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-samuele-intaschi" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/samuele-intaschi.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/samuele-intaschi.jpg" alt="Poster: MAP3DNet: Multimodal Aesthetic Prediction for 3D Models" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">MAP3DNet: Multimodal Aesthetic Prediction for 3D Models</h3>
+            <p class="poster-presenter">Samuele Intaschi</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Samuele Intaschi, Francesco Banterle, Massimiliano Corsini, Daniela Giorgi, Paolo Cignoni</p>
+              <p class="poster-contact"><a href="mailto:samuele.intaschi@isti.cnr.it">samuele.intaschi@isti.cnr.it</a></p>
+              <div class="poster-abstract"><p>With the growing availability of 3D assets, predicting how appealing a 3D model is to people has become increasingly important. Unlike technical quality assessment, aesthetic appeal also depends on design choices, semantic meaning and context. We formulate aesthetic prediction as a regression problem, using the ratio of likes to views on a content-sharing platform as a scalable proxy for collective appreciation, and collect Vida3D, a dataset of 6,414 Sketchfab models with author tags and engagement data. MAP3DNet represents each model as a set of views rendered from different camera angles and combines visual features with textual information from artist tags and automatically generated captions. Visual features are the strongest cue, tags add complementary semantic information, and combining the two improves prediction, especially for highly appreciated assets. The model ranks consistently across categories such as characters and creatures, architecture, and cultural heritage.</p></div>
+              <a class="poster-pdf" href="assets/posters/samuele-intaschi.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-andrea-iommi" data-areas="AI/ML|Explainable AI">
+          <a class="poster-thumb" href="assets/posters/andrea-iommi.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/andrea-iommi.jpg" alt="Poster: XAI in Screening: How Can We Explain a Selection Process?" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">XAI in Screening: How Can We Explain a Selection Process?</h3>
+            <p class="poster-presenter">Andrea Iommi</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Explainable AI</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:andrea.iommi@phd.unipi.it">andrea.iommi@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Automated screening ranks candidates, for example the CVs received for a job offer, and the people involved need to understand why a candidate ends up where they do. This poster brings together published, submitted and ongoing work around one question: can we build an interpretable screening pipeline? It covers how to generate synthetic CVs from a causal graph designed with HR professionals, since real CVs are scarce and private (AEQUITAS workshop at ECAI 2025); how to use knowledge bases such as ESCO and O*NET for inspectable skill matching (submitted); RuleTreeRank, a tree-based ranking model that comes close to LambdaMART in nDCG@10 (Discovery Science 2026); counterfactual explanations for rankings, which can expose a planted gender bias (IEEE BigData 2025); and work in progress comparing explanations over human-readable CV fields with explanations over engineered features.</p><p>Each part comes with open research questions that can become Master&#x27;s thesis topics.</p></div>
+              <a class="poster-pdf" href="assets/posters/andrea-iommi.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-giacomo-lagomarsini" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/giacomo-lagomarsini.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/giacomo-lagomarsini.jpg" alt="Poster: Parallel Reservoir Computing" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Parallel Reservoir Computing</h3>
+            <p class="poster-presenter">Giacomo Lagomarsini</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Matteo Pinna, Giacomo Lagomarsini, Andrea Ceni, Claudio Gallicchio</p>
+              <p class="poster-contact"><a href="mailto:giacomo.lagomarsini@phd.unipi.it">giacomo.lagomarsini@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>What if most of a neural network never had to be trained? Reservoir computing does exactly this. It is a framework for learning from data that unfold in time, like speech, sensor readings or financial series. An input signal drives a large, fixed, randomly connected recurrent network called the “reservoir.” The reservoir turns the history of the input into a rich set of internal states. Only a simple linear readout is trained on top of those states, so training comes down to linear regression: fast, cheap and stable. Because the reservoir is never trained, it doesn’t even have to be software. Optical, electronic and mechanical systems can act as reservoirs too. Classic reservoirs have two weaknesses, though. They have to process data one time step after another, and large reservoirs take up a lot of memory. Parallel Echo State Network (ParalESN) addresses both. It uses reservoirs whose recurrence is linear and diagonal in the complex domain, so a whole sequence can be processed in parallel. ParalESN is as accurate as traditional reservoirs on time-series benchmarks at a much lower computational cost, also competing with fully trained networks while using orders of magnitude less computation and energy.</p></div>
+              <a class="poster-pdf" href="assets/posters/giacomo-lagomarsini.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-lanpei-li" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/lanpei-li.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/lanpei-li.jpg" alt="Poster: STABLE: A Continual Learning Optimizer with Adaptive Drift Control" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">STABLE: A Continual Learning Optimizer with Adaptive Drift Control</h3>
+            <p class="poster-presenter">Lanpei Li</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Xiaoyan Li, Lanpei Li, Massimo Coppola, Vincenzo Lomonaco, Antonio Carta</p>
+              <p class="poster-contact"><a href="mailto:lanpei@phd.unipi.it">lanpei@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Continual learning suffers from catastrophic forgetting, leading to the loss of past knowledge and unstable adaptation across task streams. Existing approaches typically address this issue through replay buffers, architectural changes, or additional regularization terms. We argue that forgetting is a consequence of unstable learning dynamics, which may benefit from an optimizer-level solution. The main challenge is that learning dynamics are time-dependent, as demonstrated by empirical phenomena such as the stability gap. First, we formally prove that, for distance-based classifiers, bounded parameter drift guarantees bounded margin erosion under a local score-stability condition. Based on this insight, we propose STABLE, a primal–dual optimizer with adaptive drift control. STABLE enforces a drift budget by increasing the dual variable when the budget is violated and decreasing it otherwise. This results in high stability without penalizing plasticity. Experiments on long-horizon unimodal streams and CLIP-based multimodal streams show that vanilla PEFT baselines trained with STABLE match or outperform specialized continual learning methods. In the multimodal setting, STABLE further preserves zero-shot transfer, matching or exceeding dedicated multimodal continual learning methods.</p></div>
+              <a class="poster-pdf" href="assets/posters/lanpei-li.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-malio-li" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/malio-li.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/malio-li.jpg" alt="Poster: Exploring by the Shape of the World" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Exploring by the Shape of the World</h3>
+            <p class="poster-presenter">Malio Li</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:malio.li@phd.unipi.it">malio.li@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Learning with temporal abstraction has been a central topic in recent years. Intelligent agents should learn to make decisions with different layers of abstraction and reason over an extended time-scale, thus providing a foundation for more efficient learning, planning, and decision-making in complex environments. Two prominent approaches to temporal abstraction are successor representations and the option framework, which capture temporal structure from complementary perspectives. We present a general view of both families of methods: the option framework, which introduces a clear subdivision of decisions into two levels, and successor representations, which encode the expected future occupancy of states under a given policy.
+We then discuss how they contribute to temporal abstraction, improve the efficiency of reinforcement learning, and support the development of agents capable of operating across multiple timescales.</p></div>
+              <a class="poster-pdf" href="assets/posters/malio-li.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-luca-miglior" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/luca-miglior.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/luca-miglior.jpg" alt="Poster: CompFlow: Composing Velocity Fields for Multi-Condition Generation" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">CompFlow: Composing Velocity Fields for Multi-Condition Generation</h3>
+            <p class="poster-presenter">Luca Miglior</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Luca Miglior, Vincenzo Gervasi, Davide Bacciu</p>
+              <p class="poster-contact"><a href="mailto:luca.miglior@phd.unipi.it">luca.miglior@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Generative models handle individual conditions well, but combining several at once does not scale: a bespoke model cannot be trained for every combination of attributes. CompFlow asks a simpler question: if a model already knows each condition separately, what is the right way to combine them at inference time? For Gaussian probability paths, the difference between a conditional and the unconditional flow-matching velocity is proportional to the gradient of a noised conditional likelihood, the same quantity behind classifier-free guidance. Adding these residuals with independent weights therefore implements an exact tempered Product-of-Experts, generalizing classifier-free guidance from one condition to arbitrarily many, with no retraining. A UNet trained only with single-object supervision composes up to five objects at inference, jointly controlling shape, color and position. CompFlow also transfers zero-shot to FLUX.1 [dev], enforcing up to five simultaneous constraints while needing up to 30× fewer network evaluations than energy-based samplers.</p></div>
+              <a class="poster-pdf" href="assets/posters/luca-miglior.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-giuseppe-passalacqua" data-areas="AI and Education">
+          <a class="poster-thumb" href="assets/posters/giuseppe-passalacqua.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/giuseppe-passalacqua.jpg" alt="Poster: ALMA – Artificial Learning Mentor Avatar: A Minimal and Sustainable AI Assistant for Education" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">ALMA – Artificial Learning Mentor Avatar: A Minimal and Sustainable AI Assistant for Education</h3>
+            <p class="poster-presenter">Giuseppe Passalacqua</p>
+            <ul class="poster-tags"><li>AI and Education</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Giuseppe Passalacqua, Federico Longoni, Stefania La Rocca, Giuseppe Riva</p>
+              <p class="poster-contact"><a href="mailto:giuseppe.passalacqua@phd.unipi.it">giuseppe.passalacqua@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Research on teacher avatars and educational conversational agents has increased over the last decade. It has grown even faster with the rise of large language models (LLMs), multimodal interaction, and immersive learning environments. These developments allow agents to use more natural dialogue, more detailed visual forms, and greater autonomy.
+Many studies report clear benefits for engagement, social presence, and perceived support. Learners often feel more accompanied, more involved, and more motivated when an avatar is present than when they use text-only or impersonal interfaces. In contrast, the effects on learning outcomes are less consistent. Improvements in performance and retention are often indirect or dependent on motivational and relational factors. Importantly, effectiveness seems to depend on how the intervention is designed, especially the pedagogical role given to the agent and the interaction pattern it follows.
+These results change the main design question. The issue is not how to make avatars more human-like, immersive, or autonomous. The issue is how to design them, so they support learning in a reliable way while reducing predictable risks. We therefore propose to move from technological maximization (where progress is linked to more embodiment and more autonomy) to pedagogical sustainability where progress means maintaining a coherent instructional relationship over time. From this perspective, innovation is not reduced but guided. The aim is to prioritize designs that are both useful and sustainable in the long term.</p></div>
+              <a class="poster-pdf" href="assets/posters/giuseppe-passalacqua.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-samuele-sabella" data-areas="AI/ML">
+          <div class="poster-thumb poster-thumb-empty">
+            <span class="poster-thumb-title">Operating Regimes of Decentralized Learning Under Mobility and Bandwidth Constraints</span>
+            <span class="poster-thumb-note">Abstract only</span>
+          </div>
+          <div class="poster-info">
+            <h3 class="poster-title">Operating Regimes of Decentralized Learning Under Mobility and Bandwidth Constraints</h3>
+            <p class="poster-presenter">Samuele Sabella</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:samuele.sabella@iit.cnr.it">samuele.sabella@iit.cnr.it</a></p>
+              <div class="poster-abstract"><p>Decentralized learning is a promising paradigm for collaborative training in mobile and pervasive systems, as it avoids a central coordinator and does not require sharing raw data. Yet, most analyses rely on idealized communication assumptions that break down in wireless settings, where connectivity is intermittent, topology changes due to mobility, and bandwidth is limited. We study decentralized averaging under client asynchrony, time-varying contact graphs, and technology-dependent throughput constraints. We implement a fully decentralized protocol that overlaps synchronization with local training and supports partial tensor-level transfers when contacts end early. Using Random Waypoint mobility and multiple wireless technologies (Bluetooth LE, LTE, and Wi-Fi), we quantify how network dynamics and link capacity impact convergence. We identify three operating regimes: (i) inter-contact time largely dictates convergence via mixing, (ii) partial updates are often well tolerated when contacts are frequent, and (iii) very dense contact patterns can trigger contention, reducing effective throughput. These findings provide a practical lens to reason about decentralized learning deployments over realistic wireless systems, highlighting when improving connectivity, increasing bandwidth, or mitigating contention is most impactful.</p></div>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-syed-muzakkir-reza-sabri" data-areas="Cybersecurity, Networking and Blockchain">
+          <a class="poster-thumb" href="assets/posters/muzakkir-sabri.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/muzakkir-sabri.jpg" alt="Poster: Defensive Agentic AI for EtherHiding Investigation" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Defensive Agentic AI for EtherHiding Investigation</h3>
+            <p class="poster-presenter">Syed Muzakkir Reza Sabri</p>
+            <ul class="poster-tags"><li>Cybersecurity, Networking and Blockchain</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:muzakkirr.sabri@phd.unipi.it">muzakkirr.sabri@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Many recent cyber-threat intelligence reports have documented a critical security risk related to the decentralized infrastructure known as EtherHiding. It is a novel and dangerous tactic in which attackers deliberately use public blockchains (e.g., Ethereum, BNB Smart Chain, Polygon) to embed malware payloads and command-and-control logic. EtherHiding includes multiple techniques such as storing payloads in smart contracts, redirecting commands or payload locations, and using a multi-tier contract pattern as a resilient infrastructure for sharing malicious configuration. Firstly, the compromised website initiates retrieval, afterwards the contract calls return encoded data, and subsequently the off-chain infrastructure delivers executables. Existing research pointed out that malware can use blockchains as dead-drop resolvers (DDR) and C2 coordination channels. However, the evidence needed for the investigation remains fragmented between blocks, contract versions, endpoint traces, URLs, threat reports, and analyst notes.
+This research discusses whether a controlled, tool-using artificial intelligence agent can help in analysis without becoming an opaque or unsafe autonomous decision-maker. The proposed idea is not a general-purpose cyber-agent but a methodology for selected EVM-compatible chains that combines systematic on-chain data extraction, temporal evidence reconstruction, integration of related findings for evidential reasoning, and human approval. To measure the effectiveness and advantage of the suggested approach, it must be compared with deterministic scripts, retrieval-augmented generation (RAG), and an unaided language model. The anticipated outcome will be an open and inspectable investigation toolkit, a constrained agent prototype, and empirical evidence about where agentic assistance adds value and where it fails. The research excludes autonomous blocking, transaction execution, offensive deployment, and claims of universal coverage.</p></div>
+              <a class="poster-pdf" href="assets/posters/muzakkir-sabri.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-vincenzo-sammartino" data-areas="AI/ML|Cybersecurity, Networking and Blockchain|Distributed Computing and HPC">
+          <a class="poster-thumb" href="assets/posters/vincenzo-sammartino.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/vincenzo-sammartino.jpg" alt="Poster: Security Digital Twins: Measuring Cyber Risk Without Touching the Network" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Security Digital Twins: Measuring Cyber Risk Without Touching the Network</h3>
+            <p class="poster-presenter">Vincenzo Sammartino</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Cybersecurity, Networking and Blockchain</li><li>Distributed Computing and HPC</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:vincenzo.sammartino@phd.unipi.it">vincenzo.sammartino@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>How much would an attack on a network cost, before it happens? Real networks cannot be attacked to find out, and active scanning can disrupt them. My research answers the question on a Security Digital Twin: a living model of an organisation’s hosts, services and vulnerabilities, kept in sync with the real network. The twin is built passively from a mirrored copy of the traffic, with no agents and no active scans. This is implemented in NotLine, a non-intrusive monitoring platform already deployed in real organisations. On the twin, an attack graph captures every path an intruder could follow. One structure then answers five security questions: discovery, prevention, detection (where to place intrusion detection systems), diversion and forensics. Monte Carlo simulations turn these paths into risk figures such as the probability of compromise and the mean time to compromise, including the effect of unknown zero-day vulnerabilities. Current work links attack paths to expected economic loss, assesses how faithful a twin really is, and uses large language model agents to turn attack paths into threat-hunting hypotheses for Security Operations Centres. The poster walks through the pipeline from raw traffic to risk-informed decisions.</p></div>
+              <a class="poster-pdf" href="assets/posters/vincenzo-sammartino.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-roberta-savella" data-areas="AI/ML|Legal and Ethical Aspects of AI">
+          <a class="poster-thumb" href="assets/posters/roberta-savella.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/roberta-savella.jpg" alt="Poster: Fundamental Rights and Artificial Intelligence: a metrics-informed impact assessment" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Fundamental Rights and Artificial Intelligence: a metrics-informed impact assessment</h3>
+            <p class="poster-presenter">Roberta Savella</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Legal and Ethical Aspects of AI</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Roberta Savella, Roberto Trasarti, Francesca Pratesi, Eleonora Cappuccio</p>
+              <p class="poster-contact"><a href="mailto:roberta.savella@phd.unipi.it">roberta.savella@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>The AI Act mandates a Fundamental Rights Impact Assessment (FRIA) for some deployers of high-risk AI systems. However, the exact procedure to perform this assessment is not provided by the Regulation.</p><p>We propose a FRIA framework and a prototype that join the legal and computer science perspectives using metrics to help the deployer perform the evaluation. Our framework also takes into account the voices of the groups of people potentially affected by the use of the AI system under evaluation, through a questionnaire that is generated by our FRIA prototype. The proposed framework and prototype were evaluated during a workshop with deployers and civil society members, and their feedback will be included in the next research steps.</p><p>The poster will present the general architecture of the system and the evaluation obtained during the first test.</p></div>
+              <a class="poster-pdf" href="assets/posters/roberta-savella.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-leonardo-stoppani" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/leonardo-stoppani.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/leonardo-stoppani.jpg" alt="Poster: Spatial Relations in Text-to-Video Generation" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Spatial Relations in Text-to-Video Generation</h3>
+            <p class="poster-presenter">Leonardo Stoppani</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:leonardo.stoppani@phd.unipi.it">leonardo.stoppani@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Text-to-video models generate convincing clips from a sentence, but they often get spatial relations wrong: on prompts with two relations, such as “a yellow duck waddles along a path, to the right of a flowerpot and below a butterfly”, the models we tested get fewer than a quarter of the relations right. Looking inside the model helps: the cross-attention between video patches and prompt words yields maps that light up where each object will be drawn, and the layout of the scene is settled in the first denoising steps. GraphSteer builds on this. It turns the prompt into a scene graph, scores every relation from the generator&#x27;s attention maps with a small graph network, and nudges the noisy latent during the first 8 of 50 denoising steps so that all relations hold. It needs no bounding boxes, no layout planner and no retraining of the video model, and it raises the spatial score of CogVideoX-5B on T2V-CompBench from 0.545 to 0.631.</p></div>
+              <a class="poster-pdf" href="assets/posters/leonardo-stoppani.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-matteo-tolloso" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/matteo-tolloso.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/matteo-tolloso.jpg" alt="Poster: Multi-Fidelity Training Reshapes Uncertainty Decomposition in Atomistic Models" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Multi-Fidelity Training Reshapes Uncertainty Decomposition in Atomistic Models</h3>
+            <p class="poster-presenter">Matteo Tolloso</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Matteo Tolloso, Davide Bacciu, Luigi Bonati</p>
+              <p class="poster-contact"><a href="mailto:matteo.tolloso@phd.unipi.it">matteo.tolloso@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Multi-fidelity training, which combines abundant low-fidelity data with scarce high-fidelity labels, is increasingly common in atomistic modeling, but its effect on predictive uncertainty remains largely unexplored. We investigate this question using deep ensembles of mean–variance MACE models trained on ANI-1x, contrasting high-fidelity training from scratch with low-fidelity pretraining followed by fine-tuning. We characterize aleatoric, epistemic, and total uncertainty throughout training and under two distribution shifts: unseen molecular systems and higher-energy configurations. We find that pretraining reduces prediction error and improves uncertainty-based ranking across all test sets, but does not yield well-calibrated predictive variances; calibration deteriorates more severely under energy extrapolation. Training-dynamics analysis localizes most of this calibration degradation to high-fidelity optimization, during which the learned aleatoric variance becomes overconfident on held-out data. Moreover, multi-fidelity fine-tuning produces a more effective uncertainty-based acquisition function than high-fidelity training from scratch. These findings show that uncertainty ranking and calibration capture distinct properties and must be assessed separately in multi-fidelity atomistic models, especially under extrapolation.</p></div>
+              <a class="poster-pdf" href="assets/posters/matteo-tolloso.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-alessandro-trenta" data-areas="AI/ML">
+          <a class="poster-thumb" href="assets/posters/alessandro-trenta.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/alessandro-trenta.jpg" alt="Poster: Learning and Embedding Physics for Weather and Climate" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Learning and Embedding Physics for Weather and Climate</h3>
+            <p class="poster-presenter">Alessandro Trenta</p>
+            <ul class="poster-tags"><li>AI/ML</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-contact"><a href="mailto:alessandro.trenta@phd.unipi.it">alessandro.trenta@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Communication between distant nodes in graph neural networks is complicated by oversmoothing and the computational and topological bottlenecks of GNNs, mainly caused by their inherently dissipative node dynamics. We show how we can exploit dynamical and physical systems by embedding their properties into the node feature dynamics, achieving conservative message propagation and long-range communication. We then show how we can exploit this to better learn complex and large-scale physical systems. We also study how we can compose multiple physical models, each with its favorable properties. Finally, we present the problem of learning a physical system from data, without knowing the governing equations, and how we try to learn them.</p></div>
+              <a class="poster-pdf" href="assets/posters/alessandro-trenta.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-calogero-turco" data-areas="Cybersecurity, Networking and Blockchain">
+          <a class="poster-thumb" href="assets/posters/calogero-turco.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/calogero-turco.jpg" alt="Poster: From Solo Issuing to an Orchestra: Design and Seamless Augmentation of Self-Sovereign Identity for Multi-Signature Verifiable Credentials" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">From Solo Issuing to an Orchestra: Design and Seamless Augmentation of Self-Sovereign Identity for Multi-Signature Verifiable Credentials</h3>
+            <p class="poster-presenter">Calogero Turco</p>
+            <ul class="poster-tags"><li>Cybersecurity, Networking and Blockchain</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">C. Turco, A. De Salve, P. Mori, L. Ricci</p>
+              <p class="poster-contact"><a href="mailto:calogero.turco@phd.unipi.it">calogero.turco@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>Verifiable Credentials (VCs) are digital claims that can be cryptographically verified, and a key building block of Self-Sovereign Identity and of the European Digital Identity (EUDI) Wallet under eIDAS 2.0. Many real-world attestations need several issuers, such as a driving license issued by an authority together with a medical center, a joint degree from several universities, or a certificate from multiple certification bodies, yet today each issuer releases a separate credential.</p><p>This poster presents OrchestraBLS, which lets multiple issuers sign a single credential together using Boneh–Lynn–Shacham (BLS) aggregate signatures, combined with Decentralized Identifiers (DIDs) and proofs of possession. The verifier checks one aggregate signature instead of N separate credentials: with 32 issuers, a multi-issuer VC takes about 10 KB instead of 116 KB, around 91% smaller. Checking the BLS signature first also acts as a fail-fast gate, avoiding 92–97% of the full verification time when the signature is invalid.</p></div>
+              <a class="poster-pdf" href="assets/posters/calogero-turco.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        <li class="poster-card" id="poster-saul-urso" data-areas="AI/ML|Distributed Computing and HPC">
+          <a class="poster-thumb" href="assets/posters/saul-urso.pdf" target="_blank" rel="noopener">
+            <img src="assets/posters/thumbs/saul-urso.jpg" alt="Poster: Finding the Right Agent: The Cost of Router-Assisted Discovery in the Internet of Agents" width="720" height="1019" loading="lazy" decoding="async">
+          </a>
+          <div class="poster-info">
+            <h3 class="poster-title">Finding the Right Agent: The Cost of Router-Assisted Discovery in the Internet of Agents</h3>
+            <p class="poster-presenter">Saul Urso</p>
+            <ul class="poster-tags"><li>AI/ML</li><li>Distributed Computing and HPC</li></ul>
+            <details class="poster-details">
+              <summary>Abstract</summary>
+              <p class="poster-authors">Saul Urso, Emanuele Carlini, Patrizio Dazzi, Matteo Mordacchini</p>
+              <p class="poster-contact"><a href="mailto:saul.urso@phd.unipi.it">saul.urso@phd.unipi.it</a></p>
+              <div class="poster-abstract"><p>The Internet of Agents (IoA) envisions decentralized environments in which Large Language Model (LLM) agents must identify suitable peers to execute tasks. However, limited local knowledge makes agent discovery challenging, as exploring the overlay can reveal more capable agents while introducing additional communication costs. In this paper, we investigate the trade-off between task quality and discovery cost when LLM routers are used to estimate agents&#x27; task-specific capabilities. We compare discovery policies that differ in how they explore the overlay and use router predictions, evaluating their performance across heterogeneous LLMs and overlay configurations varying in topology, density, and size. Our results show that router-assisted selection within the immediate neighborhood already provides substantial improvements in task quality at limited cost. Broader exploration approaches the quality achieved with global knowledge, but incurs significantly higher communication costs with diminishing gains. We further find that neighborhood density has a stronger influence on discovery effectiveness than overlay topology, while overlay growth widens the quality gap between local and global knowledge. These findings characterize the benefits and costs of router-assisted agent discovery in decentralized IoA environments.</p></div>
+              <a class="poster-pdf" href="assets/posters/saul-urso.pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+            </details>
+          </div>
+        </li>
+        </ul>
+        <button class="carousel-btn carousel-next" type="button" aria-label="Next posters" hidden>→</button>
+      </div>
+      <p class="carousel-status" aria-live="polite"></p>
     </section>
 
     <section>
@@ -136,6 +612,28 @@
   </main>
 
   <footer class="footer">Organized by the PhD student representatives · <a href="/first-edition/">First edition (2024)</a></footer>
+  <dialog class="poster-modal" aria-labelledby="poster-modal-title">
+    <div class="poster-modal-inner">
+      <button class="poster-modal-close" type="button" aria-label="Close">×</button>
+      <a class="poster-modal-image" target="_blank" rel="noopener"><img alt=""></a>
+      <div class="poster-modal-text">
+        <p class="poster-modal-presenter"></p>
+        <h3 id="poster-modal-title"></h3>
+        <p class="poster-modal-authors"></p>
+        <p class="poster-modal-contact" hidden>Contact: <a></a></p>
+        <ul class="poster-tags"></ul>
+        <div class="poster-abstract"></div>
+        <div class="poster-modal-actions">
+          <a class="btn poster-modal-pdf" target="_blank" rel="noopener">Open the poster (PDF)</a>
+          <span class="poster-modal-nav">
+            <button type="button" class="carousel-btn poster-modal-prev" aria-label="Previous poster">←</button>
+            <button type="button" class="carousel-btn poster-modal-next" aria-label="Next poster">→</button>
+          </span>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <script src="assets/posters.js?v=5" defer></script>
   <script data-goatcounter="https://phd-spotlight.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>

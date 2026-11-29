@@ -9,6 +9,11 @@ package manager, framework, or automated test suite configured.
 - `index.html`: all page content, metadata, registration links, and analytics.
 - `style.css`: layout, typography, colors, responsive rules, and animations.
 - `assets/organizers/`: organizer photographs.
+- `assets/posters/`: 2026 poster PDFs, named `<name>-<surname>.pdf`, and
+  `thumbs/<same name>.jpg` previews (720 px wide, rendered from the PDF with
+  Ghostscript). `assets/posters.js` drives the poster carousel.
+- `assets/Presenters_proposal.csv`: cleaned export of the "Present a poster"
+  form (see "Posters" below). It contains presenters' email addresses.
 - `assets/favicon.svg`: site icon.
 - `first-edition/`: static archive of the 2024 edition, linked from the footer
   ("First edition (2024)"). It is built output, not sources: generated from
@@ -16,8 +21,8 @@ package manager, framework, or automated test suite configured.
   `jekyll build --baseurl /first-edition`. Its CSS is the original production
   `main.css`. The branch's `css/main.scss` has no front matter, so Jekyll does
   not compile it. Do not hand-edit it; rebuild instead.
-- `Makefile`: `make publish` copies `index.html`, `style.css`, `assets/**` and
-  `first-edition/**` to the department server with `rclone copy` (no
+- `Makefile`: `make publish` copies `index.html`, `style.css`, `assets/**` (except
+  `assets/*.csv`) and `first-edition/**` to the department server with `rclone copy` (no
   deletions). It needs a local rclone SFTP remote named exactly `PHDSPOTLIGHT`.
 - `.nojekyll`: retain for static GitHub Pages hosting.
 - `AGENTS.md`: shared project guidance and decisions.
@@ -34,7 +39,7 @@ when a browser is available, especially long organizer descriptions. Check local
 asset references and registration links after relevant edits. Do not add tests
 that merely duplicate static copy, or claim browser validation if none was done.
 
-The stylesheet currently uses a version query in `index.html` (`style.css?v=7`).
+The stylesheet currently uses a version query in `index.html` (`style.css?v=10`).
 Increment it when changing CSS if needed to prevent stale cached styles. If a
 reported visual change is missing, inspect the loaded stylesheet and deployment
 before making further speculative design changes.
@@ -69,6 +74,19 @@ Retain the dark navy background, warm gold accents, the three animated
 spotlights (a centre beam plus dimmer left and right beams with independent
 timing), and responsive layout. Preserve keyboard focus indicators, meaningful
 image alt text, and reduced-motion support.
+
+The hero also has a **poster stand** (`<figure class="stand">`, requested
+2026-11-29): a wooden easel holding a framed poster, lit by its own beam and
+a floor pool, with a slow sheen across the paper. `assets/posters.js` cycles
+through the poster thumbnails every 4.5 s with a crossfade, showing presenter
+and title below; it pauses on hover/focus, when the tab is hidden and under
+reduced motion. Clicking the poster opens its abstract dialog; the "See all
+the posters" button links to `#posters`. On desktop (≥ 960 px) the stand sits
+beside the hero text (200–250 px wide). On narrower screens it is 150 px wide,
+without the title line, and sits right after the date badge, before the
+Attend/Present buttons (`.hero-inner` becomes `display: contents`), so that it
+appears in the first screen. The user asked for it to be visible immediately. Without
+JavaScript it shows the first poster.
 
 The following are two separate text blocks with visibly distinct typography:
 
@@ -130,6 +148,38 @@ sizes. Do not restore the original root-level copy. Other photos are named
 Alessio's photograph is `assets/organizers/alessio-cascione.jpg`, downloaded from
 `https://acascione.github.io/profile.webp` (the source serves JPEG data despite
 its extension). His name links to his personal website, https://acascione.github.io/.
+
+## Posters (2026)
+
+The "Posters" section sits between Program and Join. Each poster is a static
+`<li class="poster-card">` in `index.html`, sorted by surname: thumbnail linked
+to the PDF, title, presenter, research-area tags and a `<details>` abstract.
+With JavaScript, `assets/posters.js` adds area filters (only areas shared by
+at least two posters), prev/next buttons and a `<dialog>` with the large
+preview, authors, abstract and PDF link; without it the cards stay a
+scrollable row with expandable abstracts. Each card has an id such as
+`#poster-matteo-tolloso`, which opens that poster's dialog when shared.
+
+The site shows the poster title, not the form title, when they differ.
+Decisions taken on 2026-11-29, to confirm with presenters:
+
+- Abstracts drafted from the poster text because the form abstract was
+  missing or described a different work: Luca Miglior (CompFlow; the form
+  described "Stable Transformers for Graph Generation"), Calogero Turco
+  (OrchestraBLS; the form described LEADER), Andrea Iommi (form text was an
+  Italian outline), Leonardo Stoppani (form said "TBD"), and Jordi Guillem
+  Condom-Tibau and Samuele Intaschi (posters without a form entry).
+- Samuele Sabella and Gabriel Alfredo Carmona Tabja submitted abstracts but
+  no poster PDF: their cards show "Abstract only".
+- Publishing posters online requires the presenters' consent.
+
+Each poster shows the presenter's contact email (user decision, 2026-11-29),
+in the dialog and in the no-JavaScript abstract: the form address, except
+Claudia Gentili (PhD address printed on her poster) and Samuele Intaschi
+(address from his poster). Jordi Condom-Tibau has no known address.
+
+`assets/Presenters_proposal.csv` also holds timestamps and other form data. It
+is listed in `.gitignore` and excluded from `make publish`; keep it that way.
 
 ## GoatCounter and sharing links
 

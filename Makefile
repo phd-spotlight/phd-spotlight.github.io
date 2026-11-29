@@ -4,4 +4,4 @@
 # Requires a local rclone SFTP remote named exactly PHDSPOTLIGHT.
 # rclone copy never deletes remote files.
 publish:
-	rclone copy -v . PHDSPOTLIGHT:/web --include '/index.html' --include '/style.css' --include '/assets/**' --include '/first-edition/**'
+	rclone copy -v . PHDSPOTLIGHT:/web --exclude '/assets/*.csv' --include '/index.html' --include '/style.css' --include '/assets/**' --include '/first-edition/**'
