@@ -180,6 +180,13 @@ Claudia Gentili (PhD address printed on her poster) and Samuele Intaschi
 
 `assets/Presenters_proposal.csv` also holds timestamps and other form data. It
 is listed in `.gitignore` and excluded from `make publish`; keep it that way.
+The exclusion uses ordered `--filter` rules: an earlier `--exclude` mixed with
+`--include` was ignored by rclone and uploaded the CSV on 2026-11-29. It was
+deleted from the server within seconds; the access log shows no download.
+
+Published on 2026-11-29 (commits `4c9dcdc`, `6a445b4`) to GitHub Pages and,
+with `make publish`, to the department server; all posters, previews and
+`posters.js` were verified to return 200 on both hosts, and the CSV 404.
 
 ## GoatCounter and sharing links
 
