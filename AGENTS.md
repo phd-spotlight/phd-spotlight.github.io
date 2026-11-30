@@ -222,6 +222,7 @@ Use these source-specific links when sharing the same website:
 | Department email | https://phd-spotlight.github.io/?utm_source=department-email |
 | LinkedIn | https://phd-spotlight.github.io/?utm_source=linkedin |
 | WhatsApp | https://phd-spotlight.github.io/?utm_source=whatsapp |
+| Instagram post | https://phd-spotlight.github.io/?utm_source=instagram |
 | Printed poster QR code | https://phd-spotlight.github.io/?utm_source=poster-qr |
 
 These are prepared sharing links, not evidence that posts, emails, or QR codes
