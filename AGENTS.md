@@ -56,7 +56,8 @@ replaced by a **Photos** section (four photos, square crops framed low because
 of the ceiling, each linking to the full image), and the Join section replaced
 by "Stay in touch" (presenter emails are in each poster). The Attend and
 Present-a-poster form links were removed; the notes below describe the
-pre-event site and are kept as history.
+pre-event site and are kept as history. Published on 2026-11-30 (commit
+`78d2ebb`) to GitHub Pages and with `make publish`; verified on both hosts.
 
 - Name: **PhD Spotlight 2026**.
 - Institution: **Department of Computer Science, University of Pisa**.
