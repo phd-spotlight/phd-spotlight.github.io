@@ -202,6 +202,12 @@ body {
 .meta time span:last-child { color: var(--accent); }
 .meta span { white-space: nowrap; }
 .meta i { font-style: normal; color: var(--accent); opacity: 0.6; margin: 0 0.7em; }
+.thanks {
+  margin: 14px 0 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--soft);
+}
 
 .cta {
   margin-top: 36px;
@@ -554,6 +560,35 @@ a:focus-visible {
   color: var(--accent);
 }
 .join strong::after { content: " →"; }
+
+/* ---------- Photos ---------- */
+.photos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.photos a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  transition: border-color 0.2s ease;
+}
+.photos a:hover { border-color: rgba(255, 200, 87, 0.5); }
+.photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* the photos show a lot of ceiling: frame the people */
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 85%;
+  transition: transform 0.4s ease;
+}
+.photos a:hover img { transform: scale(1.03); }
 
 .people {
   list-style: none;
@@ -953,6 +988,7 @@ button:focus-visible,
   html { scroll-behavior: auto; }
   .beam, .pool, .scroll-hint { animation: none; }
   .poster-card, .poster-card:hover { transform: none; transition: none; }
+  .photos img, .photos a:hover img { transform: none; transition: none; }
   .stand-light, .stand-frame::after { animation: none; }
   .stand-frame img, .stand-caption { transition: none; }
 }

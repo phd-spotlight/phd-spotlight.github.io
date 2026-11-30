@@ -14,6 +14,8 @@ package manager, framework, or automated test suite configured.
   Ghostscript). `assets/posters.js` drives the poster carousel.
 - `assets/Presenters_proposal.csv`: cleaned export of the "Present a poster"
   form (see "Posters" below). It contains presenters' email addresses.
+- `assets/photos/`: event photos (`<name>.jpg`, max 1500×2000, and
+  `<name>-720.jpg` previews), resized with EXIF and location data removed.
 - `assets/favicon.svg`: site icon.
 - `first-edition/`: static archive of the 2024 edition, linked from the footer
   ("First edition (2024)"). It is built output, not sources: generated from
@@ -39,12 +41,22 @@ when a browser is available, especially long organizer descriptions. Check local
 asset references and registration links after relevant edits. Do not add tests
 that merely duplicate static copy, or claim browser validation if none was done.
 
-The stylesheet currently uses a version query in `index.html` (`style.css?v=10`).
+The stylesheet currently uses a version query in `index.html` (`style.css?v=11`).
 Increment it when changing CSS if needed to prevent stale cached styles. If a
 reported visual change is missing, inspect the loaded stylesheet and deployment
 before making further speculative design changes.
 
 ## Event content
+
+**The event took place on 2026-11-30 and went well.** The site was switched
+to its post-event state that day: hero date badge followed by "It's a wrap:
+thank you all for coming!", hero buttons "Browse the posters" (`#posters`) and
+"See the photos" (`#photos`), About in the past tense, the draft Program
+replaced by a **Photos** section (four photos, square crops framed low because
+of the ceiling, each linking to the full image), and the Join section replaced
+by "Stay in touch" (presenter emails are in each poster). The Attend and
+Present-a-poster form links were removed; the notes below describe the
+pre-event site and are kept as history.
 
 - Name: **PhD Spotlight 2026**.
 - Institution: **Department of Computer Science, University of Pisa**.
